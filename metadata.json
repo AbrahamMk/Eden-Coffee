@@ -1,0 +1,6 @@
+{
+  "name": "Eden Coffee & Peanut Butter",
+  "description": "Premium showcase and interactive ordering experience for Eden Coffee & Peanut Butter, capturing the artisanal essence of Gefersa, Oromia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

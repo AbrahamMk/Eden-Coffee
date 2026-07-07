@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #fbfbe2;
+  --color-surface-dim: #dbdcc3;
+  --color-surface-bright: #fbfbe2;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f5dc;
+  --color-surface-container: #efefd7;
+  --color-surface-container-high: #eaead1;
+  --color-surface-container-highest: #e4e4cc;
+  --color-on-surface: #1b1d0e;
+  --color-on-surface-variant: #4e453d;
+  --color-inverse-surface: #303221;
+  --color-inverse-on-surface: #f2f2d9;
+  --color-outline: #80756c;
+  --color-outline-variant: #d2c4ba;
+  --color-primary: #33210d;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #4b3621;
+  --color-on-primary-container: #bd9f83;
+  --color-secondary: #79573f;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffd1b3;
+  --color-on-secondary-container: #7a5840;
+  --color-tertiary: #3a1e06;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #533318;
+  --color-on-tertiary-container: #ca9b79;
+  
+  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "EB Garamond", serif;
+  --font-display: "EB Garamond", serif;
+}
+
+/* Custom visual utilities from the design */
+.texture-overlay {
+  background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.grain-bg {
+  background-color: #fbfbe2;
+  background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+}
+
+/* Base resets to match the original style */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fbfbe2;
+  color: #1b1d0e;
+  font-family: "Work Sans", sans-serif;
+}
